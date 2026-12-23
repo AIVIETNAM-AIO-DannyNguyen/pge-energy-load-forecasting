@@ -1,5 +1,5 @@
 # PG&E Energy Analytics Challenge
-This repository contains the code, data, and analysis developed for the goal is to forecast hourly electricity load for a full calendar year in a designated California region using historical data and exogenous environmental variables. The project leverages machine learning techniques—most notably, the XGBoost algorithm—to capture complex non-linear interactions between electricity load, temperature, and Global Horizontal Irradiance (GHI).
+This repository contains the code, data, and analysis developed for the 2025 PG&E Energy Analytics Challenge. Our goal is to forecast hourly electricity load for a full calendar year in a designated California region using historical data and exogenous environmental variables. The project leverages machine learning techniques—most notably, the XGBoost algorithm—to capture complex non-linear interactions between electricity load, temperature, and Global Horizontal Irradiance (GHI).
 
 ## Overview
 The challenge focuses on accurately predicting electricity demand under realistic conditions, where forecasts for any given day must be generated using only data available up to that time. Our methodology includes:
